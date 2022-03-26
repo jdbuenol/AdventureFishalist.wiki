@@ -2,7 +2,7 @@
 
 ## TEAM LOGO
 
-[WIP]
+![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/SunCatchers.png)
 
 ## Description (Made by Juan Jose)
 
