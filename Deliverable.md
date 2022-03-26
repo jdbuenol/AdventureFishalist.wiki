@@ -1,6 +1,6 @@
 # Deliverable
 
-## TEAM LOGO
+## TEAM LOGO (Made by Julian Bueno)
 
 ![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/SunCatchers.png)
 
