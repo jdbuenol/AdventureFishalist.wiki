@@ -1,5 +1,8 @@
-Home:
+## Home:
+![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/HomePage.png)
 
-Admin Home:
+## Admin Home:
+![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/AdminHomePage.png)
 
-Shopping Cart:
+## Shopping Cart:
+![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/ShoppingCartPage.png)
