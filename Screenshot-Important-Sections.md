@@ -1,4 +1,5 @@
 # Important Sections
+The screenshots of what we considered were the most important parts in the app
 ## Home
 ![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/HomePage.png)
 
