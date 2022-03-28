@@ -1,3 +1,4 @@
+#Important Sections
 ## Home
 ![](https://github.com/jdbuenol/AdventureFishalist/blob/main/docs/images/HomePage.png)
 
