@@ -1,7 +1,8 @@
-Popular Products at Home:
+# Interesting Features
+## Popular Products at Home
 
-Random Fish Button:
+## Random Fish Button
 
-Map of Species Locations
+## Map of Species Locations
 
-Shopping Cart:
+## Shopping Cart
